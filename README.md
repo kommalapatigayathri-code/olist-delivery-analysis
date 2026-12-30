@@ -34,5 +34,5 @@ PostgreSQL, pgAdmin
 The results show an association between late delivery and low ratings, not proof of cause.
 
 ## Files
-- `01_data_quality_checks.sql`
-- `02_delivery_analysis.sql`
+- `data_quality_checks.sql`
+- `data__analysis.sql`
